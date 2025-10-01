@@ -1,0 +1,28 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+@import "bootstrap/dist/css/bootstrap.min.css";
+.retro-bg {
+    background: linear-gradient(135deg, #0d0d16, #1a1a2e) !important;
+    font-family: 'Press Start 2P', monospace, Arial, sans-serif !important;
+}
+
+header.bg-white {
+    background: transparent !important; /* header ga putih lagi */
+    border-bottom: 2px solid #00ffd1;  /* kasih garis neon */
+}
+
+nav, aside {
+    background: #111122 !important; /* sidebar gelap */
+    color: #e0e0ff !important;
+}
+
+nav a, aside a {
+    color: #00ffd1 !important;
+    text-shadow: 0 0 5px #00ffd1, 0 0 15px #00ffd1;
+    font-family: 'Press Start 2P', monospace !important;
+}
+
+nav a:hover, aside a:hover {
+    color: #ff00ff !important;
+}
